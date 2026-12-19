@@ -13,7 +13,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <AssemblyName>ExplosiveBelt</AssemblyName>
     <RootNamespace>ExplosiveBelt</RootNamespace>
-    <Version>1.0.7</Version>
+    <Version>1.0.8</Version>
     <Authors>ExplosiveBelt project</Authors>
     <Product>ExplosiveBelt</Product>
     <Description>SCP:SL 14.2.9 пояс-самоделка: .belt / .det</Description>

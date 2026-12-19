@@ -130,6 +130,10 @@ namespace ExplosiveBelt
             Vector3 spawnPosition = playerRoot.position;
             spawnPosition.y += hipY0;
             Quaternion spawnRotation = playerRoot.rotation;
+            // Исключить пояс из MEROptimizer ДО спавна: иначе примитивы будут
+            // уничтожены на сервере, а клиент получит замороженные клон-снимки.
+            MeroGuard.EnsureExcluded(SchematicName);
+
             object handle = MerBridge.Spawn(SchematicName, spawnPosition, spawnRotation, out string spawnError);
             if (handle == null)
             {
