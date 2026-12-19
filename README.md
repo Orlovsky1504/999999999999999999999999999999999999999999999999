@@ -177,7 +177,8 @@ dotnet build -c Release -p:GameRefs=/путь/к/SCPSL_Data/Managed
 
 ```
 src/                    — исходники плагина (ExplosiveBelt.csproj + *.cs)
-src/schematic/          — explosive_belt.json (13 блоков: 12 сегментов + пряжка)
+src/schematic/          — explosive_belt.json (17 блоков: 12 сегментов, пряжка,
+                          граната из 4 примитивов: корпус/горлышко/рычаг/кольцо)
 dist/ExplosiveBelt.dll  — собранная версия (Release, net48)
 tests/JsonFormatTest/   — форматный тест схематика (Utf8Json, net8)
 tools/CommandProbe/     — пробный плагин: проверка регистрации команд

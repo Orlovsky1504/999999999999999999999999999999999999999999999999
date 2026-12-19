@@ -11,9 +11,9 @@
         "z": 0.3
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 0.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -35,12 +35,12 @@
       "Position": {
         "x": 0.15,
         "y": 0.95,
-        "z": 0.259808
+        "z": 0.2598
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 30.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -60,14 +60,14 @@
       "ObjectId": 103,
       "ParentId": 1,
       "Position": {
-        "x": 0.259808,
+        "x": 0.2598,
         "y": 0.95,
         "z": 0.15
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 60.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -92,9 +92,9 @@
         "z": 0.0
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 90.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -114,14 +114,14 @@
       "ObjectId": 105,
       "ParentId": 1,
       "Position": {
-        "x": 0.259808,
+        "x": 0.2598,
         "y": 0.95,
         "z": -0.15
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 120.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -143,12 +143,12 @@
       "Position": {
         "x": 0.15,
         "y": 0.95,
-        "z": -0.259808
+        "z": -0.2598
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 150.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -173,9 +173,9 @@
         "z": -0.3
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 180.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -197,12 +197,12 @@
       "Position": {
         "x": -0.15,
         "y": 0.95,
-        "z": -0.259808
+        "z": -0.2598
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 210.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -222,14 +222,14 @@
       "ObjectId": 109,
       "ParentId": 1,
       "Position": {
-        "x": -0.259808,
+        "x": -0.2598,
         "y": 0.95,
         "z": -0.15
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 240.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -254,9 +254,9 @@
         "z": -0.0
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 270.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -276,14 +276,14 @@
       "ObjectId": 111,
       "ParentId": 1,
       "Position": {
-        "x": -0.259808,
+        "x": -0.2598,
         "y": 0.95,
         "z": 0.15
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 300.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -305,12 +305,12 @@
       "Position": {
         "x": -0.15,
         "y": 0.95,
-        "z": 0.259808
+        "z": 0.2598
       },
       "Rotation": {
-        "x": 0.0,
+        "x": 0,
         "y": 330.0,
-        "z": 0.0
+        "z": 0
       },
       "Scale": {
         "x": 0.165,
@@ -335,9 +335,9 @@
         "z": 0.315
       },
       "Rotation": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0
+        "x": 0,
+        "y": 0,
+        "z": 0
       },
       "Scale": {
         "x": 0.12,
@@ -348,6 +348,114 @@
       "Properties": {
         "PrimitiveType": 3,
         "Color": "B9B9B9FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "GrenadeBody",
+      "ObjectId": 114,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.0,
+        "y": 0.885,
+        "z": -0.338
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Scale": {
+        "x": 0.055,
+        "y": 0.065,
+        "z": 0.055
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "445544FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "GrenadeNeck",
+      "ObjectId": 115,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.0,
+        "y": 0.956,
+        "z": -0.338
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Scale": {
+        "x": 0.028,
+        "y": 0.022,
+        "z": 0.028
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "333333FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "GrenadeLever",
+      "ObjectId": 116,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.032,
+        "y": 0.94,
+        "z": -0.338
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Scale": {
+        "x": 0.026,
+        "y": 0.058,
+        "z": 0.013
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "8C8C8CFF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "GrenadePinRing",
+      "ObjectId": 117,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.038,
+        "y": 0.962,
+        "z": -0.338
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Scale": {
+        "x": 0.026,
+        "y": 0.026,
+        "z": 0.026
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "C0C0C0FF",
         "PrimitiveFlags": 2,
         "Static": true
       }
