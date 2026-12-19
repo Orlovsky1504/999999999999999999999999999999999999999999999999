@@ -1,2 +1,2 @@
-6dbbcf71adf32ac10f9cc75fc4b8d3c59d72c2e3020837a1830d069c87189bf1  dist/ExplosiveBelt-1.0.5.zip
-edee05a5e2913bf813f4f003326695ba430aec12843e374aa3f460c341470680  dist/ExplosiveBelt.dll
+c732a05267f39f9456315b384e118a533acca8d2afaae22f5c5bff1dbbc09412  dist/ExplosiveBelt-1.0.6.zip
+be5a282c48ffe096a580a7d822cdd412330133042d9f3bab5e872f0951e32ced  dist/ExplosiveBelt.dll

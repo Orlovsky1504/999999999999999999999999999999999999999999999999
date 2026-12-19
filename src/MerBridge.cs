@@ -21,9 +21,12 @@ namespace ExplosiveBelt
         private static readonly string[] CandidateAssemblyNames = { "MER", "ProjectMER", "MapEditorReborn" };
 
         private static bool _resolveAttempted;
-        private static MethodInfo _spawnMethod;   // ObjectSpawner.SpawnSchematic(...)
+        private static MethodInfo _spawnMethod;   // ObjectSpawner.SpawnSchematic(string, ...)
+        private static MethodInfo _spawnWithOptionsMethod; // SpawnSchematic(SerializableSchematic, SchematicSpawnOptions)
         private static MethodInfo _destroyMethod; // SchematicObject.Destroy()
         private static Type _schematicType;
+        private static Type _serializableSchematicType;
+        private static Type _spawnOptionsType;
 
         /// <summary>Причина недоступности (для сообщений игроку/логу), либо null.</summary>
         public static string UnavailableReason { get; private set; }
@@ -70,6 +73,30 @@ namespace ExplosiveBelt
                 _destroyMethod = _schematicType != null
                     ? _schematicType.GetMethod("Destroy", BindingFlags.Public | BindingFlags.Instance, null, Type.EmptyTypes, null)
                     : null;
+
+                // Опционально: перегрузка со SchematicSpawnOptions — нужна, чтобы передать
+                // OptimizePrimitives=false (официальная ручка MER для ДВИЖУЮЩИХСЯ схематиков:
+                // без неё бэкенд MEROptimizer может усыпить блоки пояса).
+                try
+                {
+                    Assembly projAsm = spawner.Assembly;
+                    _serializableSchematicType = projAsm.GetType(
+                        "ProjectMER.Features.Serializable.Schematics.SerializableSchematic", false);
+                    _spawnOptionsType = projAsm.GetType("ProjectMER.Features.SchematicSpawnOptions", false);
+                    if (_serializableSchematicType != null && _spawnOptionsType != null)
+                    {
+                        _spawnWithOptionsMethod = spawner
+                            .GetMethods(BindingFlags.Public | BindingFlags.Static)
+                            .FirstOrDefault(m => m.Name == "SpawnSchematic"
+                                && m.GetParameters().Length == 2
+                                && m.GetParameters()[0].ParameterType == _serializableSchematicType
+                                && m.GetParameters()[1].ParameterType == _spawnOptionsType);
+                    }
+                }
+                catch
+                {
+                    _spawnWithOptionsMethod = null;
+                }
 
                 UnavailableReason = null;
                 Logger.Info($"[ExplosiveBelt] ProjectMER подключён: {spawner.Assembly.GetName().Name} "
@@ -187,8 +214,11 @@ namespace ExplosiveBelt
         {
             _resolveAttempted = false;
             _spawnMethod = null;
+            _spawnWithOptionsMethod = null;
             _destroyMethod = null;
             _schematicType = null;
+            _serializableSchematicType = null;
+            _spawnOptionsType = null;
             UnavailableReason = null;
         }
 
@@ -206,16 +236,7 @@ namespace ExplosiveBelt
 
             try
             {
-                ParameterInfo[] ps = _spawnMethod.GetParameters();
-                object result;
-                if (ps.Length == 4)
-                    result = _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation, Vector3.one });
-                else if (ps.Length == 3 && ps[2].ParameterType == typeof(Quaternion))
-                    result = _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation });
-                else if (ps.Length == 3)
-                    result = _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation.eulerAngles });
-                else
-                    result = _spawnMethod.Invoke(null, new object[] { schematicName, position });
+                object result = SpawnWithOptions(schematicName, position, rotation);
 
                 if (result == null)
                 {
@@ -239,6 +260,58 @@ namespace ExplosiveBelt
                 Logger.Error("[ExplosiveBelt] SpawnSchematic invoke failed: " + e);
                 return null;
             }
+        }
+
+        /// <summary>
+        /// Спавн через SpawnSchematic(SerializableSchematic, SchematicSpawnOptions) с
+        /// OptimizePrimitives=false — MER сам рекомендует этот флаг для движущихся
+        /// схематиков (иначе оптимизатор может усыпить блоки: клиент увидит их на
+        /// спавн-позе и больше не обновит). Любая ошибка рефлексии → тихий фолбэк
+        /// на строковую перегрузку.
+        /// </summary>
+        private static object SpawnWithOptions(string schematicName, Vector3 position, Quaternion rotation)
+        {
+            if (_spawnWithOptionsMethod != null && _serializableSchematicType != null && _spawnOptionsType != null)
+            {
+                try
+                {
+                    object serializable = Activator.CreateInstance(_serializableSchematicType);
+                    SetProp(serializable, "SchematicName", schematicName);
+                    SetProp(serializable, "Position", position);
+                    SetProp(serializable, "Rotation", rotation.eulerAngles);
+                    SetProp(serializable, "Scale", Vector3.one);
+
+                    object options = Activator.CreateInstance(_spawnOptionsType);
+                    SetProp(options, "OptimizePrimitives", false);
+
+                    object result = _spawnWithOptionsMethod.Invoke(null, new[] { serializable, options });
+                    if (result != null)
+                        return result;
+
+                    Logger.Warn("[ExplosiveBelt] Options-спавн вернул null — пробую строковую перегрузку.");
+                }
+                catch (Exception e)
+                {
+                    Exception inner = e.InnerException ?? e;
+                    Logger.Warn("[ExplosiveBelt] Options-спавн не удался (" + inner.Message + ") — строковая перегрузка.");
+                }
+            }
+
+            ParameterInfo[] ps = _spawnMethod.GetParameters();
+            if (ps.Length == 4)
+                return _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation, Vector3.one });
+            if (ps.Length == 3 && ps[2].ParameterType == typeof(Quaternion))
+                return _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation });
+            if (ps.Length == 3)
+                return _spawnMethod.Invoke(null, new object[] { schematicName, position, rotation.eulerAngles });
+            return _spawnMethod.Invoke(null, new object[] { schematicName, position });
+        }
+
+        private static void SetProp(object target, string name, object value)
+        {
+            PropertyInfo prop = target.GetType().GetProperty(name, BindingFlags.Public | BindingFlags.Instance);
+            if (prop != null && prop.CanWrite)
+                prop.SetValue(target, value, null);
         }
 
         /// <summary>

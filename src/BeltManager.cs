@@ -163,16 +163,15 @@ namespace ExplosiveBelt
                 // корня — их локальные позы константны и едут иерархией корня.
                 root.transform.localScale = Vector3.one;
 
-                // Страховка: если MER/кто-то оставил серверный объект или компоненты
-                // выключенными — Update/LateUpdate не выполнялись бы и пояс стоял бы
-                // на месте при корректном спавне на клиенте. Включаем принудительно.
+                // Страховка корня: объект должен быть активен, а собственный toy корня —
+                // включён (именно его LateUpdate шлёт позу корня клиентам). Детей НЕ
+                // трогаем: MER намеренно выключает их компоненты (PrimitiveTransformSync
+                // гоняет их синхронизацию по transform.hasChanged).
                 if (!root.activeSelf)
                     root.SetActive(true);
-                foreach (MonoBehaviour mb in root.GetComponentsInChildren<MonoBehaviour>(true))
-                {
-                    if (mb != null && !mb.enabled)
-                        mb.enabled = true;
-                }
+                AdminToyBase holderToy = root.GetComponent<AdminToyBase>();
+                if (holderToy != null && !holderToy.enabled)
+                    holderToy.enabled = true;
 
                 // Сетевая синхронизация всех игрушек схематика (корень + блоки):
                 //  - syncInterval=0: дельты каждый тик (движение пояса);
