@@ -26,6 +26,7 @@ namespace ExplosiveBelt
         public override Version RequiredApiVersion => new Version(1, 1, 7);
 
         private BeltEventHandler _eventHandler;
+        private UnityEngine.GameObject _followerGo;
 
         public override void Enable()
         {
@@ -34,7 +35,14 @@ namespace ExplosiveBelt
 
             BeltManager.Initialize();
 
-            Logger.Info("[ExplosiveBelt] Включён. Команды: .belt (надеть/снять), .det (подрыв). "
+            // Раннер покадрового следования поясов за носителями.
+            _followerGo = new UnityEngine.GameObject("ExplosiveBeltFollower");
+            UnityEngine.Object.DontDestroyOnLoad(_followerGo);
+            _followerGo.AddComponent<BeltFollower>();
+
+            // Версия в логе — чтобы сразу видеть, какая DLL реально загружена.
+            Version ver = GetType().Assembly.GetName().Version;
+            Logger.Info("[ExplosiveBelt] Включён (v" + ver + "). Команды: .belt (надеть/снять), .det (подрыв). "
                 + "Схематик: '" + BeltManager.SchematicName + "'.");
         }
 
@@ -43,6 +51,12 @@ namespace ExplosiveBelt
             // Снимаем все визуальные объекты и сетевые сущности, отписываемся от событий.
             BeltManager.ClearAll("плагин выключается");
             MerBridge.Reset();
+
+            if (_followerGo != null)
+            {
+                UnityEngine.Object.Destroy(_followerGo);
+                _followerGo = null;
+            }
 
             if (_eventHandler != null)
             {
