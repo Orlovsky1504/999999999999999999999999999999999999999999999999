@@ -118,16 +118,18 @@ namespace ExplosiveBelt
 
             ushort grenadeSerial = held.Serial;
 
-            // 1) Опора: кость hip (таз) модели персонажа — уровень пояса, двигается при
-            // приседе и анимациях. Если кость недоступна (не-гуманоидная роль) — фолбэк
-            // на корень персонажа со смещением до уровня талии.
+            // 1) Опора движения — КОРЕНЬ персонажа (двигается сервером всегда);
+            // кость hip — только источник высоты талии (присед), с защитой от
+            // «замороженной» кости в BeltTracker.
+            Transform playerRoot = player.GameObject.transform;
             Transform hip = BoneResolver.GetHipBone(player.ReferenceHub);
-            Transform anchor = hip != null ? hip : player.GameObject.transform;
-            Vector3 anchorOffset = hip != null ? Vector3.zero : new Vector3(0f, 0.95f, 0f);
+            float hipY0 = hip != null ? hip.position.y - playerRoot.position.y : 0.95f;
 
-            // 2) Спавн схематика в позе опоры (граната ещё НЕ потрачена).
-            Vector3 spawnPosition = anchor.TransformPoint(anchorOffset);
-            Quaternion spawnRotation = anchor.rotation;
+            // 2) Спавн схематика точь-в-точь в позе первого кадра трекера
+            //    (граната ещё НЕ потрачена).
+            Vector3 spawnPosition = playerRoot.position;
+            spawnPosition.y += hipY0;
+            Quaternion spawnRotation = playerRoot.rotation;
             object handle = MerBridge.Spawn(SchematicName, spawnPosition, spawnRotation, out string spawnError);
             if (handle == null)
             {
@@ -156,10 +158,21 @@ namespace ExplosiveBelt
                 // Корень НЕ роднится с персонажем: клиентское родительство идёт через
                 // RpcChangeParent и на клиентах не приживается (проверено в игре), а локальная
                 // поза родителя константна — дельты бы не уходили. Вместо этого пояс живёт в
-                // мировых координатах: трекер пишет позу hip каждый кадр, клиент применяет её
-                // мгновенно (см. BeltTracker). Блоки остаются детьми корня — их локальные позы
-                // константны и едут иерархией корня.
+                // мировых координатах: трекер пишет позу каждый кадр от корня персонажа,
+                // клиент применяет её мгновенно (см. BeltTracker). Блоки остаются детьми
+                // корня — их локальные позы константны и едут иерархией корня.
                 root.transform.localScale = Vector3.one;
+
+                // Страховка: если MER/кто-то оставил серверный объект или компоненты
+                // выключенными — Update/LateUpdate не выполнялись бы и пояс стоял бы
+                // на месте при корректном спавне на клиенте. Включаем принудительно.
+                if (!root.activeSelf)
+                    root.SetActive(true);
+                foreach (MonoBehaviour mb in root.GetComponentsInChildren<MonoBehaviour>(true))
+                {
+                    if (mb != null && !mb.enabled)
+                        mb.enabled = true;
+                }
 
                 // Сетевая синхронизация всех игрушек схематика (корень + блоки):
                 //  - syncInterval=0: дельты каждый тик (движение пояса);
@@ -180,10 +193,12 @@ namespace ExplosiveBelt
                     atb.NetworkScale = atb.transform.localScale;
                 }
 
-                // Покадровый трекер: поза корня = поза кости hip в МИРЕ (+ смещение фолбэка).
+                // Покадровый трекер: движение от корня персонажа, высота — от hip.
                 BeltTracker tracker = root.AddComponent<BeltTracker>();
-                tracker.Bone = anchor;
-                tracker.Offset = anchorOffset;
+                tracker.Bone = playerRoot;
+                tracker.Hip = hip;
+                tracker.FixedHipY = hipY0;
+                tracker.UserId = player.UserId;
 
                 _belts[player.UserId] = new BeltRecord
                 {
