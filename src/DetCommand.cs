@@ -26,6 +26,12 @@ namespace ExplosiveBelt.Commands
                 return false;
             }
 
+            if (!player.IsAlive)
+            {
+                response = "Только живой игрок может подрывать пояс.";
+                return false;
+            }
+
             if (!BeltManager.HasBelt(player))
             {
                 response = "Пояс не надет — подрывать нечего. Наденьте его командой .belt.";

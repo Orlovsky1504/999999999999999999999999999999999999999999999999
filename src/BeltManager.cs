@@ -7,7 +7,6 @@ using LabApi.Features.Console;
 using LabApi.Features.Wrappers;
 using UnityEngine;
 using GrenadeProjectile = LabApi.Features.Wrappers.TimedGrenadeProjectile;
-using LabPrimitiveToy = LabApi.Features.Wrappers.PrimitiveObjectToy;
 using Logger = LabApi.Features.Console.Logger;
 
 namespace ExplosiveBelt
@@ -79,7 +78,9 @@ namespace ExplosiveBelt
 
             if (record.RootGo == null)
             {
-                // Схематик уничтожен извне — состояние уже неактуально.
+                // Схематик уничтожен извне (round restart, другой плагин) —
+                // состояние уже неактуально; логируем, чтобы это не было тихим.
+                Logger.Warn("[ExplosiveBelt] Схематик пояса " + key + " уничтожен извне — запись очищена.");
                 _belts.Remove(key);
                 return false;
             }
