@@ -152,23 +152,26 @@ namespace ExplosiveBelt
                     return false;
                 }
 
-                // Родитель — корень персонажа: у него есть NetworkIdentity, поэтому
-                // AdminToyBase несёт клиенту родителя (начальный payload и RpcChangeParent),
-                // а сам пояс позиционируется покадрово трекером (см. BeltTracker).
-                root.transform.SetParent(player.GameObject.transform, true);
+                // Корень НЕ роднится с персонажем: клиентское родительство идёт через
+                // RpcChangeParent и на клиентах не приживается (проверено в игре), а локальная
+                // поза родителя константна — дельты бы не уходили. Вместо этого пояс живёт в
+                // мировых координатах: трекер пишет позу hip каждый кадр, клиент применяет её
+                // мгновенно (см. BeltTracker). Блоки остаются детьми корня — их локальные позы
+                // константны и едут иерархией корня.
                 root.transform.localScale = Vector3.one;
 
-                // Сетевая синхронизация всех игрушек схематика (корень + блоки) —
-                // по рецепту SLWardrobe (SuitBinder.SetupSuitPart):
-                //  - syncInterval=0: дельты каждый тик;
-                //  - NetworkMovementSmoothing=40: плавное доехание на клиенте;
-                //  - IsStatic=false: без этого AdminToyBase.LateUpdate не рассылает позу;
-                //  - явная запись текущей локальной позы в SyncVar — «принуждает» дельту
-                //    уйти сразу с правильными значениями (а не с payload спавна).
+                // Сетевая синхронизация всех игрушек схематика (корень + блоки):
+                //  - syncInterval=0: дельты каждый тик (движение пояса);
+                //  - NetworkMovementSmoothing=0: клиент применяет позу мгновенно
+                //    (телепорт в UpdatePositionClient) — без лага догоняния;
+                //  - IsStatic=false: при IsStatic=true клиент в LateUpdate ВООБЩЕ игнорирует
+                //    входящие позиции (decompiled: if (!IsStatic) UpdatePositionClient) —
+                //    именно это блокировало движение в v1.0.1;
+                //  - явная запись текущей позы в SyncVar — инициализация значений.
                 foreach (AdminToyBase atb in root.GetComponentsInChildren<AdminToyBase>(true))
                 {
                     atb.syncInterval = 0f;
-                    atb.NetworkMovementSmoothing = 40;
+                    atb.NetworkMovementSmoothing = 0;
                     if (atb.IsStatic)
                         atb.NetworkIsStatic = false;
                     atb.NetworkPosition = atb.transform.localPosition;
@@ -176,7 +179,7 @@ namespace ExplosiveBelt
                     atb.NetworkScale = atb.transform.localScale;
                 }
 
-                // Покадровый трекер: поза корня = поза кости hip (+ смещение фолбэка).
+                // Покадровый трекер: поза корня = поза кости hip в МИРЕ (+ смещение фолбэка).
                 BeltTracker tracker = root.AddComponent<BeltTracker>();
                 tracker.Bone = anchor;
                 tracker.Offset = anchorOffset;
