@@ -192,12 +192,20 @@ namespace ExplosiveBelt
                     atb.NetworkScale = atb.transform.localScale;
                 }
 
+                // Держатель: resend-канал шлёт позу ~10 раз/с — клиент должен
+                // плавно догонять между отправками, а не телепортироваться.
+                if (holderToy != null)
+                    holderToy.NetworkMovementSmoothing = 30;
+
                 // Покадровый трекер: движение от корня персонажа, высота — от hip.
                 BeltTracker tracker = root.AddComponent<BeltTracker>();
                 tracker.Bone = playerRoot;
                 tracker.Hip = hip;
                 tracker.FixedHipY = hipY0;
-                tracker.UserId = player.UserId;
+
+                // Форс-ресинк корня через канал начального спавна (см. HolderResync) —
+                // единственный доказанно работающий канал доставки позы на клиент.
+                root.AddComponent<HolderResync>();
 
                 _belts[player.UserId] = new BeltRecord
                 {
