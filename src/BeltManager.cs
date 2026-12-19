@@ -118,15 +118,12 @@ namespace ExplosiveBelt
 
             ushort grenadeSerial = held.Serial;
 
-            // 1) Опора движения — КОРЕНЬ персонажа (двигается сервером всегда);
-            // кость hip — только источник высоты талии (присед), с защитой от
-            // «замороженной» кости в BeltTracker.
+            // 1) Высота талии над корнем игрока — снимается один раз на надевание.
             Transform playerRoot = player.GameObject.transform;
             Transform hip = BoneResolver.GetHipBone(player.ReferenceHub);
             float hipY0 = hip != null ? hip.position.y - playerRoot.position.y : 0.95f;
 
-            // 2) Спавн схематика точь-в-точь в позе первого кадра трекера
-            //    (граната ещё НЕ потрачена).
+            // 2) Спавн схематика в позе талии (граната ещё НЕ потрачена).
             Vector3 spawnPosition = playerRoot.position;
             spawnPosition.y += hipY0;
             Quaternion spawnRotation = playerRoot.rotation;
@@ -159,12 +156,15 @@ namespace ExplosiveBelt
                     return false;
                 }
 
-                // Корень НЕ роднится с персонажем: клиентское родительство идёт через
-                // RpcChangeParent и на клиентах не приживается (проверено в игре), а локальная
-                // поза родителя константна — дельты бы не уходили. Вместо этого пояс живёт в
-                // мировых координатах: трекер пишет позу каждый кадр от корня персонажа,
-                // клиент применяет её мгновенно (см. BeltTracker). Блоки остаются детьми
-                // корня — их локальные позы константны и едут иерархией корня.
+                // Прикрепить пояс к игроку (SetParent): дальше позу несут иерархии —
+                // сервер и каждый клиент двигают пояс вместе с игроком без сетевых
+                // обновлений позы вовсе (плавно, без дёрганий). AdminToyBase сам
+                // реагирует: OnTransformParentChanged → RpcChangeParent всем клиентам,
+                // OnSerialize несёт родителя новым/зайдшим позже. worldPositionStays=true:
+                // локальное смещение талии (hipY0) сохраняется автоматически.
+                // MEROptimizer исключён (MeroGuard) — клиентские блоки настоящие,
+                // поэтому иерархия доходит до них целиком.
+                root.transform.SetParent(player.GameObject.transform, true);
                 root.transform.localScale = Vector3.one;
 
                 // Страховка корня: объект должен быть активен, а собственный toy корня —
@@ -178,7 +178,7 @@ namespace ExplosiveBelt
                     holderToy.enabled = true;
 
                 // Сетевая синхронизация всех игрушек схематика (корень + блоки):
-                //  - syncInterval=0: дельты каждый тик (движение пояса);
+                //  - syncInterval=0: дельты каждый тик (локальная поза/кадры состояния);
                 //  - NetworkMovementSmoothing=0: клиент применяет позу мгновенно
                 //    (телепорт в UpdatePositionClient) — без лага догоняния;
                 //  - IsStatic=false: при IsStatic=true клиент в LateUpdate ВООБЩЕ игнорирует
@@ -196,20 +196,7 @@ namespace ExplosiveBelt
                     atb.NetworkScale = atb.transform.localScale;
                 }
 
-                // Держатель: resend-канал шлёт позу ~10 раз/с — клиент должен
-                // плавно догонять между отправками, а не телепортироваться.
-                if (holderToy != null)
-                    holderToy.NetworkMovementSmoothing = 30;
-
-                // Покадровый трекер: движение от корня персонажа, высота — от hip.
-                BeltTracker tracker = root.AddComponent<BeltTracker>();
-                tracker.Bone = playerRoot;
-                tracker.Hip = hip;
-                tracker.FixedHipY = hipY0;
-
-                // Форс-ресинк корня через канал начального спавна (см. HolderResync) —
-                // единственный доказанно работающий канал доставки позы на клиент.
-                root.AddComponent<HolderResync>();
+                // Позу больше ничего не пишет: движение несёт иерархия (см. SetParent выше).
 
                 _belts[player.UserId] = new BeltRecord
                 {
