@@ -24,8 +24,6 @@ namespace ExplosiveBelt
         /// <summary>Корневой GameObject схематика (для проверки «живости»).</summary>
         public GameObject RootGo;
 
-        /// <summary>Transform персонажа-носителя (для покадрового следования).</summary>
-        public Transform PlayerRoot;
     }
 
     /// <summary>
@@ -119,9 +117,16 @@ namespace ExplosiveBelt
 
             ushort grenadeSerial = held.Serial;
 
-            // 1) Сначала создаём пояс (граната ещё НЕ потрачена).
-            Vector3 spawnPosition = player.GameObject.transform.position;
-            Quaternion spawnRotation = player.GameObject.transform.rotation;
+            // 1) Опора: кость hip (таз) модели персонажа — уровень пояса, двигается при
+            // приседе и анимациях. Если кость недоступна (не-гуманоидная роль) — фолбэк
+            // на корень персонажа со смещением до уровня талии.
+            Transform hip = BoneResolver.GetHipBone(player.ReferenceHub);
+            Transform anchor = hip != null ? hip : player.GameObject.transform;
+            Vector3 anchorOffset = hip != null ? Vector3.zero : new Vector3(0f, 0.95f, 0f);
+
+            // 2) Спавн схематика в позе опоры (граната ещё НЕ потрачена).
+            Vector3 spawnPosition = anchor.TransformPoint(anchorOffset);
+            Quaternion spawnRotation = anchor.rotation;
             object handle = MerBridge.Spawn(SchematicName, spawnPosition, spawnRotation, out string spawnError);
             if (handle == null)
             {
@@ -129,7 +134,6 @@ namespace ExplosiveBelt
                 return false;
             }
 
-            // 2) Закрепляем на персонаже и делаем статичным (см. комментарии ниже).
             GameObject root = (handle as Component) != null ? ((Component)handle).gameObject : null;
             if (root == null)
             {
@@ -148,34 +152,40 @@ namespace ExplosiveBelt
                     return false;
                 }
 
-                LabPrimitiveToy wrapped = LabPrimitiveToy.Get(toy);
-
-                // Порядок и синхронизация (механика AdminToyBase из Assembly-CSharp):
-                //  1) Схематик спавнится ДО родительства — в начальном payload клиент получает
-                //     локальную позу, снятую ещё в мировых координатах (position = точка спавна).
-                //  2) Parent: Transform.SetParent(player, false) → OnTransformParentChanged →
-                //     RpcChangeParent(netId персонажа) → клиент делает SetParent(…, false).
-                //  3) IsStatic=false ОБЯЗАТЕЛЕН: только в этом режиме сервер каждый LateUpdate
-                //     пишет локальную позу в SyncVar — клиент перезаписывает «мировой» payload
-                //     нулём и пояс встаёт в талию. После стабилизации локальная поза константна,
-                //     SyncVar не «греется» → нулевой трафик; движение/повороты идут через
-                //     иерархию клиента (payload блоков уже содержит parent=root).
-                wrapped.Parent = player.GameObject.transform;
-                root.transform.localPosition = Vector3.zero;
-                root.transform.localRotation = Quaternion.identity;
+                // Родитель — корень персонажа: у него есть NetworkIdentity, поэтому
+                // AdminToyBase несёт клиенту родителя (начальный payload и RpcChangeParent),
+                // а сам пояс позиционируется покадрово трекером (см. BeltTracker).
+                root.transform.SetParent(player.GameObject.transform, true);
                 root.transform.localScale = Vector3.one;
-                wrapped.IsStatic = false;
 
-                // Частота отправки дельт админ-игрушек: 10 Гц — достаточно плавно
-                // при покадровой синхронизации и дёшево по трафику.
-                wrapped.SyncInterval = 0.1f;
+                // Сетевая синхронизация всех игрушек схематика (корень + блоки) —
+                // по рецепту SLWardrobe (SuitBinder.SetupSuitPart):
+                //  - syncInterval=0: дельты каждый тик;
+                //  - NetworkMovementSmoothing=40: плавное доехание на клиенте;
+                //  - IsStatic=false: без этого AdminToyBase.LateUpdate не рассылает позу;
+                //  - явная запись текущей локальной позы в SyncVar — «принуждает» дельту
+                //    уйти сразу с правильными значениями (а не с payload спавна).
+                foreach (AdminToyBase atb in root.GetComponentsInChildren<AdminToyBase>(true))
+                {
+                    atb.syncInterval = 0f;
+                    atb.NetworkMovementSmoothing = 40;
+                    if (atb.IsStatic)
+                        atb.NetworkIsStatic = false;
+                    atb.NetworkPosition = atb.transform.localPosition;
+                    atb.NetworkRotation = atb.transform.localRotation;
+                    atb.NetworkScale = atb.transform.localScale;
+                }
+
+                // Покадровый трекер: поза корня = поза кости hip (+ смещение фолбэка).
+                BeltTracker tracker = root.AddComponent<BeltTracker>();
+                tracker.Bone = anchor;
+                tracker.Offset = anchorOffset;
 
                 _belts[player.UserId] = new BeltRecord
                 {
                     UserId = player.UserId,
                     MerHandle = handle,
                     RootGo = root,
-                    PlayerRoot = player.GameObject.transform,
                 };
             }
             catch (Exception e)
@@ -353,48 +363,6 @@ namespace ExplosiveBelt
 
             Logger.Info("[ExplosiveBelt] Пояс игрока " + player.UserId + " удалён без взрыва: " + reason + ".");
             RemoveRecord(player.UserId);
-        }
-
-        /// <summary>
-        /// Покадровое следование (вызывается BeltFollower из LateUpdate, до LateUpdate
-        /// самих админ-игрушек): мировая позиция/поворот корня всегда равны персонажу.
-        ///  • Если родительство на клиенте сработало — локальная позия константна,
-        ///    SyncVar не «греется» (ноль трафика), движёт иерархия клиента.
-        ///  • Если родительство не дошло — SyncVar несёт правильную мировую позу,
-        ///    и пояс всё равно следует за игроком. Работает при любом раскладе.
-        /// </summary>
-        public static void SyncAllTransforms()
-        {
-            if (_belts.Count == 0)
-                return;
-
-            List<string> dead = null;
-            foreach (KeyValuePair<string, BeltRecord> kv in _belts)
-            {
-                BeltRecord record = kv.Value;
-                if (record.RootGo == null || record.PlayerRoot == null)
-                {
-                    if (dead == null)
-                        dead = new List<string>();
-                    dead.Add(kv.Key);
-                    continue;
-                }
-
-                record.RootGo.transform.SetPositionAndRotation(
-                    record.PlayerRoot.position, record.PlayerRoot.rotation);
-            }
-
-            if (dead == null)
-                return;
-
-            foreach (string key in dead)
-            {
-                if (_belts.TryGetValue(key, out BeltRecord record))
-                {
-                    MerBridge.Destroy(record.MerHandle);
-                    _belts.Remove(key);
-                }
-            }
         }
 
         private static void RemoveRecord(string userId)

@@ -13,7 +13,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <AssemblyName>ExplosiveBelt</AssemblyName>
     <RootNamespace>ExplosiveBelt</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.2</Version>
     <Authors>ExplosiveBelt project</Authors>
     <Product>ExplosiveBelt</Product>
     <Description>SCP:SL 14.2.9 пояс-самоделка: .belt / .det</Description>
@@ -62,6 +62,10 @@
     </Reference>
     <Reference Include="UnityEngine">
       <HintPath>$(GameRefs)/UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(GameRefs)/UnityEngine.AnimationModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.CoreModule">

@@ -7,7 +7,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.0,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.3
       },
       "Rotation": {
@@ -25,7 +25,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -34,7 +34,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.15,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.2598
       },
       "Rotation": {
@@ -52,7 +52,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -61,7 +61,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.2598,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.15
       },
       "Rotation": {
@@ -79,7 +79,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -88,7 +88,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.3,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.0
       },
       "Rotation": {
@@ -106,7 +106,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -115,7 +115,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.2598,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.15
       },
       "Rotation": {
@@ -133,7 +133,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -142,7 +142,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.15,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.2598
       },
       "Rotation": {
@@ -160,7 +160,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -169,7 +169,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.0,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.3
       },
       "Rotation": {
@@ -187,7 +187,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -196,7 +196,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.15,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.2598
       },
       "Rotation": {
@@ -214,7 +214,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -223,7 +223,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.2598,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.15
       },
       "Rotation": {
@@ -241,7 +241,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -250,7 +250,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.3,
-        "y": 0.95,
+        "y": 0.0,
         "z": -0.0
       },
       "Rotation": {
@@ -268,7 +268,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -277,7 +277,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.2598,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.15
       },
       "Rotation": {
@@ -295,7 +295,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -304,7 +304,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.15,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.2598
       },
       "Rotation": {
@@ -322,7 +322,7 @@
         "PrimitiveType": 3,
         "Color": "232323FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -331,7 +331,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.0,
-        "y": 0.95,
+        "y": 0.0,
         "z": 0.315
       },
       "Rotation": {
@@ -349,7 +349,7 @@
         "PrimitiveType": 3,
         "Color": "B9B9B9FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -358,7 +358,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.0,
-        "y": 0.885,
+        "y": -0.065,
         "z": -0.338
       },
       "Rotation": {
@@ -376,7 +376,7 @@
         "PrimitiveType": 2,
         "Color": "445544FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -385,7 +385,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.0,
-        "y": 0.956,
+        "y": 0.006,
         "z": -0.338
       },
       "Rotation": {
@@ -403,7 +403,7 @@
         "PrimitiveType": 3,
         "Color": "333333FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -412,7 +412,7 @@
       "ParentId": 1,
       "Position": {
         "x": 0.032,
-        "y": 0.94,
+        "y": -0.01,
         "z": -0.338
       },
       "Rotation": {
@@ -430,7 +430,7 @@
         "PrimitiveType": 3,
         "Color": "8C8C8CFF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     },
     {
@@ -439,7 +439,7 @@
       "ParentId": 1,
       "Position": {
         "x": -0.038,
-        "y": 0.962,
+        "y": 0.012,
         "z": -0.338
       },
       "Rotation": {
@@ -457,7 +457,7 @@
         "PrimitiveType": 0,
         "Color": "C0C0C0FF",
         "PrimitiveFlags": 2,
-        "Static": true
+        "Static": false
       }
     }
   ]
