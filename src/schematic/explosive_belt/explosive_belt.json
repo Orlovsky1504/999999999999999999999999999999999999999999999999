@@ -2,7 +2,7 @@
   "RootObjectId": 1,
   "Blocks": [
     {
-      "Name": "BeltSegment00",
+      "Name": "Band00",
       "ObjectId": 101,
       "ParentId": 1,
       "Position": {
@@ -12,24 +12,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 0.0,
+        "y": 0,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment01",
+      "Name": "Band01",
       "ObjectId": 102,
       "ParentId": 1,
       "Position": {
@@ -39,24 +39,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 30.0,
+        "y": 30,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment02",
+      "Name": "Band02",
       "ObjectId": 103,
       "ParentId": 1,
       "Position": {
@@ -66,24 +66,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 60.0,
+        "y": 60,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment03",
+      "Name": "Band03",
       "ObjectId": 104,
       "ParentId": 1,
       "Position": {
@@ -93,24 +93,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 90.0,
+        "y": 90,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment04",
+      "Name": "Band04",
       "ObjectId": 105,
       "ParentId": 1,
       "Position": {
@@ -120,24 +120,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 120.0,
+        "y": 120,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment05",
+      "Name": "Band05",
       "ObjectId": 106,
       "ParentId": 1,
       "Position": {
@@ -147,24 +147,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 150.0,
+        "y": 150,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment06",
+      "Name": "Band06",
       "ObjectId": 107,
       "ParentId": 1,
       "Position": {
@@ -174,24 +174,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 180.0,
+        "y": 180,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment07",
+      "Name": "Band07",
       "ObjectId": 108,
       "ParentId": 1,
       "Position": {
@@ -201,24 +201,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 210.0,
+        "y": 210,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment08",
+      "Name": "Band08",
       "ObjectId": 109,
       "ParentId": 1,
       "Position": {
@@ -228,24 +228,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 240.0,
+        "y": 240,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment09",
+      "Name": "Band09",
       "ObjectId": 110,
       "ParentId": 1,
       "Position": {
@@ -255,24 +255,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 270.0,
+        "y": 270,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment10",
+      "Name": "Band10",
       "ObjectId": 111,
       "ParentId": 1,
       "Position": {
@@ -282,24 +282,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 300.0,
+        "y": 300,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltSegment11",
+      "Name": "Band11",
       "ObjectId": 112,
       "ParentId": 1,
       "Position": {
@@ -309,24 +309,24 @@
       },
       "Rotation": {
         "x": 0,
-        "y": 330.0,
+        "y": 330,
         "z": 0
       },
       "Scale": {
         "x": 0.165,
-        "y": 0.09,
-        "z": 0.05
+        "y": 0.06,
+        "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "232323FF",
+        "Color": "4B4636FF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "BeltBuckle",
+      "Name": "Buckle",
       "ObjectId": 113,
       "ParentId": 1,
       "Position": {
@@ -340,26 +340,26 @@
         "z": 0
       },
       "Scale": {
-        "x": 0.12,
-        "y": 0.12,
+        "x": 0.07,
+        "y": 0.06,
         "z": 0.045
       },
       "BlockType": 1,
       "Properties": {
         "PrimitiveType": 3,
-        "Color": "B9B9B9FF",
+        "Color": "26262AFF",
         "PrimitiveFlags": 2,
         "Static": false
       }
     },
     {
-      "Name": "GrenadeBody",
+      "Name": "GrenadeLoop",
       "ObjectId": 114,
       "ParentId": 1,
       "Position": {
-        "x": 0.0,
-        "y": -0.065,
-        "z": -0.338
+        "x": 0,
+        "y": 0.03,
+        "z": -0.305
       },
       "Rotation": {
         "x": 0,
@@ -368,8 +368,35 @@
       },
       "Scale": {
         "x": 0.055,
-        "y": 0.065,
-        "z": 0.055
+        "y": 0.05,
+        "z": 0.035
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "3E3A2CFF",
+        "PrimitiveFlags": 2,
+        "Static": false
+      }
+    },
+    {
+      "Name": "GrenadeBody",
+      "ObjectId": 115,
+      "ParentId": 1,
+      "Position": {
+        "x": 0,
+        "y": -0.06,
+        "z": -0.335
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Scale": {
+        "x": 0.06,
+        "y": 0.07,
+        "z": 0.06
       },
       "BlockType": 1,
       "Properties": {
@@ -381,12 +408,12 @@
     },
     {
       "Name": "GrenadeNeck",
-      "ObjectId": 115,
+      "ObjectId": 116,
       "ParentId": 1,
       "Position": {
-        "x": 0.0,
-        "y": 0.006,
-        "z": -0.338
+        "x": 0,
+        "y": 0.012,
+        "z": -0.335
       },
       "Rotation": {
         "x": 0,
@@ -394,9 +421,9 @@
         "z": 0
       },
       "Scale": {
-        "x": 0.028,
-        "y": 0.022,
-        "z": 0.028
+        "x": 0.03,
+        "y": 0.024,
+        "z": 0.03
       },
       "BlockType": 1,
       "Properties": {
@@ -408,12 +435,12 @@
     },
     {
       "Name": "GrenadeLever",
-      "ObjectId": 116,
+      "ObjectId": 117,
       "ParentId": 1,
       "Position": {
-        "x": 0.032,
-        "y": -0.01,
-        "z": -0.338
+        "x": 0.034,
+        "y": -0.005,
+        "z": -0.335
       },
       "Rotation": {
         "x": 0,
@@ -421,9 +448,9 @@
         "z": 0
       },
       "Scale": {
-        "x": 0.026,
-        "y": 0.058,
-        "z": 0.013
+        "x": 0.028,
+        "y": 0.06,
+        "z": 0.014
       },
       "BlockType": 1,
       "Properties": {
@@ -434,13 +461,13 @@
       }
     },
     {
-      "Name": "GrenadePinRing",
-      "ObjectId": 117,
+      "Name": "GrenadeRing",
+      "ObjectId": 118,
       "ParentId": 1,
       "Position": {
-        "x": -0.038,
-        "y": 0.012,
-        "z": -0.338
+        "x": -0.04,
+        "y": 0.016,
+        "z": -0.335
       },
       "Rotation": {
         "x": 0,
@@ -448,9 +475,9 @@
         "z": 0
       },
       "Scale": {
-        "x": 0.026,
-        "y": 0.026,
-        "z": 0.026
+        "x": 0.028,
+        "y": 0.028,
+        "z": 0.028
       },
       "BlockType": 1,
       "Properties": {
