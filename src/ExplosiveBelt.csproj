@@ -1,0 +1,81 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    ExplosiveBelt — серверный плагин для SCP: Secret Laboratory 14.2.9 (LabAPI 1.1.7).
+    Сборка:  dotnet build -c Release -p:GameRefs=/путь/к/SCPSL_Data/Managed
+    Игровые библиотеки НЕ поставляются с плагином: они берутся из установки
+    выделенного сервера SCP:SL (ветка public, версия 14.2.9).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ExplosiveBelt</AssemblyName>
+    <RootNamespace>ExplosiveBelt</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>ExplosiveBelt project</Authors>
+    <Product>ExplosiveBelt</Product>
+    <Description>SCP:SL 14.2.9 пояс-самоделка: .belt / .det</Description>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <DebugType>portable</DebugType>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers>
+    <GameRefs Condition="'$(GameRefs)' == ''">$(MSBuildThisFileDirectory)refs</GameRefs>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Целевые сборки .NET Framework 4.8 (кроссплатформенная сборка) -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Тестовый проект лежит внутри этой папки и не должен попадать в плагин
+         (иначе его сгенерированные AssemblyInfo конфликтуют с нашими) -->
+    <Compile Remove="tests/**" />
+    <EmbeddedResource Remove="tests/**" />
+    <None Remove="tests/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Фактические DLL игры 14.2.9 (SCPSL_Data/Managed выделенного сервера) -->
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameRefs)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>$(GameRefs)/Assembly-CSharp-firstpass.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="LabApi">
+      <HintPath>$(GameRefs)/LabApi.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="CommandSystem.Core">
+      <HintPath>$(GameRefs)/CommandSystem.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Mirror">
+      <HintPath>$(GameRefs)/Mirror.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameRefs)/UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameRefs)/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>$(GameRefs)/UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Pooling">
+      <HintPath>$(GameRefs)/Pooling.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

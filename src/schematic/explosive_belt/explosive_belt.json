@@ -1,0 +1,356 @@
+{
+  "RootObjectId": 1,
+  "Blocks": [
+    {
+      "Name": "BeltSegment00",
+      "ObjectId": 101,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.0,
+        "y": 0.95,
+        "z": 0.3
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment01",
+      "ObjectId": 102,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.15,
+        "y": 0.95,
+        "z": 0.259808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 30.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment02",
+      "ObjectId": 103,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.259808,
+        "y": 0.95,
+        "z": 0.15
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 60.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment03",
+      "ObjectId": 104,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.3,
+        "y": 0.95,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 90.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment04",
+      "ObjectId": 105,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.259808,
+        "y": 0.95,
+        "z": -0.15
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 120.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment05",
+      "ObjectId": 106,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.15,
+        "y": 0.95,
+        "z": -0.259808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment06",
+      "ObjectId": 107,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.0,
+        "y": 0.95,
+        "z": -0.3
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 180.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment07",
+      "ObjectId": 108,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.15,
+        "y": 0.95,
+        "z": -0.259808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 210.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment08",
+      "ObjectId": 109,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.259808,
+        "y": 0.95,
+        "z": -0.15
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 240.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment09",
+      "ObjectId": 110,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.3,
+        "y": 0.95,
+        "z": -0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 270.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment10",
+      "ObjectId": 111,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.259808,
+        "y": 0.95,
+        "z": 0.15
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 300.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltSegment11",
+      "ObjectId": 112,
+      "ParentId": 1,
+      "Position": {
+        "x": -0.15,
+        "y": 0.95,
+        "z": 0.259808
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 330.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.165,
+        "y": 0.09,
+        "z": 0.05
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "232323FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    },
+    {
+      "Name": "BeltBuckle",
+      "ObjectId": 113,
+      "ParentId": 1,
+      "Position": {
+        "x": 0.0,
+        "y": 0.95,
+        "z": 0.315
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.12,
+        "y": 0.12,
+        "z": 0.045
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 3,
+        "Color": "B9B9B9FF",
+        "PrimitiveFlags": 2,
+        "Static": true
+      }
+    }
+  ]
+}

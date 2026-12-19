@@ -1,0 +1,1229 @@
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=4194304"
+    "memorysetup-bucket-allocator-block-count=1"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=4194304"
+    "memorysetup-profiler-bucket-allocator-block-count=1"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=4194304"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Processor: Intel(R) Xeon(R) Processor @ 2.60GHz, 2 core(s) @ 2600 MHz 
+Available Memory: 1982 MB 
+Linux Kernel and distribution: Linux 6.1 Debian GNU/Linux 13 64bit
+System Language: en
+Keyboard Layout: (unset)
+Mono path[0] = '/home/user/scpsl_beta/SCPSL_Data/Managed'
+Mono config path = '/home/user/scpsl_beta/SCPSL_Data/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Failed to open plugin: /home/user/scpsl_beta/SCPSL_Data/Plugins/x86_64/LibSlNative.so
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.4.11f1 (b0a1d6caadd2)
+[Subsystems] Discovering subsystems at path /home/user/scpsl_beta/SCPSL_Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.002 seconds
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+No texture data is available to upload.
+[6n[H[J[37mLoading gameplay config...
+[37mProcessing rate limits...
+[37mRate limiting loaded
+[37mLoading sharing config...
+[37mProcessing shares...
+[37mConfig sharing loaded.
+[37mConfig sharing loaded.
+[37mValidating bans...
+[37mBans has been validated.
+[37mWhitelist has been loaded.
+[37mWhitelist has been loaded.
+[37mReserved slots list has been loaded.
+[37mReserved slots list has been loaded.
+[37mServer tickrate set to: 60
+UnloadTime: 1.460564 ms
+ThreadLog initialized.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Unable to load font face for [DynamicRoboto-Thin] font asset.
+Unable to load font face for [DynamicRoboto-Light] font asset.
+Missing **FALLBACK** translation! DeathReasons:1. Default value: Recontained.
+Missing **FALLBACK** translation! DeathReasons:1. Default value: Recontained.
+Missing **FALLBACK** translation! DeathReasons:25. Default value: {0} bullet wounds.
+Missing **FALLBACK** translation! DeathReasons:2. Default value: Vaporized by the Alpha Warhead.
+Missing **FALLBACK** translation! DeathReasons:2. Default value: Vaporized by the Alpha Warhead.
+Missing **FALLBACK** translation! DeathReasons:21. Default value: Died to SCP-096.
+Missing **FALLBACK** translation! DeathReasons:3. Default value: Died to SCP-049.
+Missing **FALLBACK** translation! DeathReasons:5. Default value: Micro H.I.D.
+Missing **FALLBACK** translation! DeathReasons:5. Default value: Micro H.I.D.
+Missing **FALLBACK** translation! DeathReasons:26. Default value: Crushed.
+Missing **FALLBACK** translation! DeathReasons:26. Default value: Crushed.
+Missing **FALLBACK** translation! DeathReasons:25. Default value: {0} bullet wounds.
+Missing **FALLBACK** translation! DeathReasons:35. Default value: Multiple open wounds with small insects crawling out of them.
+Missing **FALLBACK** translation! DeathReasons:24. Default value: Killed by Marshmallow Man.
+Missing **FALLBACK** translation! DeathReasons:33. Default value: Killed by Marshmallow Man.
+Missing **FALLBACK** translation! DeathReasons:5. Default value: Tesla.
+Missing **FALLBACK** translation! DeathReasons:18. Default value: Tesla.
+[37mLoading History
+[37mLoading Favorites
+[37mLoading IPHistory
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'SnowWorldModel') is missing!
+The referenced script on this Behaviour (Game Object 'SnowWorldModel') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart2') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart7') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart12') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart8') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart16') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart24') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart1') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart10') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart6') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart17') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart14') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart9') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart22') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart4') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart21') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart15') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'NV Scope Screen Viewmodel Variant') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart5') is missing!
+The referenced script on this Behaviour (Game Object 'Anims') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart11') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart19') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart20') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart23') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart3') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'DualRenderingCamera') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart13') is missing!
+The referenced script on this Behaviour (Game Object 'SCP_173_BrokenPart18') is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Anims') is missing!
+The referenced script on this Behaviour (Game Object 'Anims') is missing!
+The referenced script on this Behaviour (Game Object 'MEDKIT_MODEL') is missing!
+The referenced script on this Behaviour (Game Object 'Noise') is missing!
+The referenced script on this Behaviour (Game Object 'CharacterCamera') is missing!
+The referenced script on this Behaviour (Game Object 'Respawn UI') is missing!
+The referenced script on this Behaviour (Game Object 'SnowWorldModel') is missing!
+The referenced script on this Behaviour (Game Object 'Tooltip') is missing!
+The referenced script on this Behaviour (Game Object 'Tutorial_Ragdoll') is missing!
+The referenced script on this Behaviour (Game Object 'Slider CI') is missing!
+The referenced script on this Behaviour (Game Object 'Slider MTF') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Ejected_BeltLink_Mesh on particle system Links. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Ejected_762_Mesh on particle system 7.62mm Casings. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_SmokePuff. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_SmokePuff. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle (1). Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_SmokePuff. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_SmokePuff. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Smoke_Emitter on particle system SCP_244_smokeCircle (1). Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Ejected_BeltLink_Mesh on particle system Belt Links. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Ejected_762_Mesh on particle system 7.62mm Casings Variant. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Plane.001 on particle system tooth. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'HeadlessBehaviour') is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+A scripted object (script unknown or not yet loaded) has a different serialization layout when loading. (Read 32 bytes but expected 60 bytes)
+Did you #if UNITY_EDITOR a section of your serialized properties in any of your scripts?
+[33mCan't load the mute file!
+[31m[PSO Tracing] Missing shader trace for Null!
+The referenced script on this Behaviour (Game Object 'NetworkManager') is missing!
+The referenced script on this Behaviour (Game Object 'Discord Manager') is missing!
+The referenced script on this Behaviour (Game Object 'Modules') is missing!
+The referenced script on this Behaviour (Game Object 'Modules') is missing!
+The referenced script on this Behaviour (Game Object 'SoundtrackController') is missing!
+The referenced script on this Behaviour (Game Object 'Modules') is missing!
+The referenced script on this Behaviour (Game Object 'Text') is missing!
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+[T4] The referenced script on this Behaviour (Game Object 'NetworkManager') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Discord Manager') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Modules') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Modules') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'SoundtrackController') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Modules') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Text') is missing!
+UnloadTime: 5.439288 ms
+[32mLoaded NorthwoodLib 1.5.0
+OnGUI function detected on MonoBehaviour, but not called, because IMGUI module is stripped.
+[32mSCP Secret Laboratory process started. Creating match...
+[37mServer tickrate set to: 60
+[37m[INFO] [LabApi] [LOADER] Loading all dependencies
+[37m[INFO] [LabApi] [LOADER] Successfully loaded 0Harmony, Version=2.3.6.0, Culture=neutral, PublicKeyToken=null
+[37m[INFO] [LabApi] [LOADER] Successfully loaded Utf8Json, Version=1.3.7.0, Culture=neutral, PublicKeyToken=8a73d3ba7e392e27
+[37m[INFO] [LabApi] [LOADER] Loading all plugins
+[37m[INFO] [LabApi] [LOADER] Successfully loaded Beta Spawn Probe
+[37m[INFO] [LabApi] [LOADER] Successfully loaded MER
+[37m[INFO] [LabApi] [LOADER] Enabling all plugins
+[37m[INFO] [LabApi] [LOADER] Successfully enabled 'Beta Spawn Probe', Version: 1.0.0.0, Author: 'ExplosiveBelt project'
+gpath.c:115: assertion 'filename != NULL' failed
+
+gpath.c:115: assertion 'filename != NULL' failed
+
+[37m[INFO] [LabApi] [LOADER] Successfully enabled 'MER', Version: 2026.12.14.1, Author: 'Michal78900'
+[32mScene Manager: Activated scene 'Loader' [Assets/_Scenes/Loader.unity]
+Missing **FALLBACK** translation! Items:59. Default value: NO_TRANSLATION
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Missing **FALLBACK** translation! RA_RoleManagement:31. Default value: NO_TRANSLATION
+Missing **FALLBACK** translation! Class_Names:31. Default value: NO_TRANSLATION
+Missing **FALLBACK** translation! RA_RoleManagement:32. Default value: NO_TRANSLATION
+Time: 2026-12-19 16:37:11.130Z
+Used GPU: Null Device
+GPU Driver versions:
+Name: Null Device Driver: NULL 1.0 [1.0]
+VRAM: 128MB
+ShaderLevel: 3.0
+Vendor: Unity Technologies
+API: Null
+Info: NULL 1.0 [1.0]
+Resolution: 640x480
+FPS Limit: 60
+Fullscreen: -1
+CPU: Intel(R) Xeon(R) Processor @ 2.60GHz
+Threads: 2
+Frequency: 2600MHz
+RAM: 1982MB
+Audio Supported: False
+OS: Debian GNU/Linux 13 (trixie) 6.1.190 X64
+Unity: 6000.4.11f1
+Framework: Mono 6.13.0 (explicit/eae75e05)
+IL2CPP: False
+Version: 15.0.0-public-beta-1-0b66881b
+Build: 9386fece863641f19d2bbb4f145e08ae
+System Language: English (United Kingdom) (en-GB)
+Game Language: en
+Launch arguments: ./SCPSL.x86_64 -nographics -stdout -port7778
+Build info:
+Game version: 15.0.0-public-beta-1-0b66881b
+Preauth version: 15.0.0
+Backward compatibility: False
+Build timestamp: 2026-12-13 23:31:04Z
+Build type: PublicBeta
+Holiday type: None
+Always accept release builds: False
+Build GUID: 9386fece863641f19d2bbb4f145e08ae
+Unity version: 6000.4.11f1
+
+Private beta: False
+Public beta: True
+Release candidate: False
+Streaming allowed: True
+Headless: True
+Modded: True
+Mod Description:
+- Beta Spawn Probe by ExplosiveBelt project [1.0.0.0]: Тест спавна схематика через MER
+- MER by Michal78900 [2026.12.14.1]: MER LabAPI
+[32mHi there! Initializing console...
+[32mDone! Type 'help' to print the list of available commands.
+[37mSelected central server: api (https://api.scpslgame.com/)
+[32mRunning as headless dedicated server. Skipping distribution platform detection.
+[37mGame version: 15.0.0-public-beta-1-0b66881b
+[37mLoading configs...
+[37mLoading gameplay config...
+[37mProcessing rate limits...
+[37mRate limiting loaded
+[37mLoading sharing config...
+[37mProcessing shares...
+[37mConfig sharing loaded.
+[37mValidating bans...
+[37mBans has been validated.
+[37mWhitelist has been loaded.
+[37mReserved slots list has been loaded.
+[37mServer tickrate set to: 60
+[33mCan't load the mute file!
+[37mConfig files loaded from /home/user/fakehome_beta/.config/SCP Secret Laboratory/config/7778/
+[37mLoading server permissions configuration...
+[37mServer permissions configuration loaded.
+[37mOnline mode is ENABLED.
+[37mStarting server...
+[37mQuery port disabled in config!
+[37mObtaining your external IP address...
+[31mInvalid signature of Central Server Key in cache!
+[37mDownloading public key from central server...
+Unloading 2015 unused Assets to reduce memory usage. Loaded Objects now: 184403.
+Total: 84.966052 ms (FindLiveObjects: 13.129924 ms CreateObjectMapping: 9.681083 ms MarkObjects: 61.066177 ms  DeleteObjects: 1.088428 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 184403.
+Total: 71.029611 ms (FindLiveObjects: 11.286960 ms CreateObjectMapping: 5.479891 ms MarkObjects: 54.010773 ms  DeleteObjects: 0.251392 ms)
+
+[37mDone, your server IP address is 136.109.101.213
+[37mInitializing game server...
+[37mServer starting at all IPv4 addresses and port 7778
+[37mServer starting at all IPv6 addresses and port 7778
+[37mCentral server public key is not loaded. Waiting...
+[37mDownloaded public key from central server.
+[37mSHA256 of public key: 0162233E7B3836FA5E5BE351AAB5789D7EF1FEBD1275C0280623B3D37F539BB8
+[31mInvalid signature of Central Server Key in cache!
+[37mUpdating key cache...
+[37mKey cache updated.
+[37mContinuing server startup sequence...
+[37mNetwork sockets mode: Native
+ConnectionRequestLoop started
+PollingLoop started
+[32mScene Manager: Starting ServerStartupOperation
+[37mIncoming connections will be no longer delayed.
+[T18] ConnectionRequestLoop started
+[T19] PollingLoop started
+The referenced script (Unknown) on this Behaviour is missing!
+[T4] The referenced script (Unknown) on this Behaviour is missing!
+[BSPAWN] NetworkServer.active, спавним схематик...
+[BSPAWN] RESULT=FAIL: SpawnSchematic вернул null. System.ArgumentException: The Object you want to instantiate is null.
+  at UnityEngine.Object.Instantiate[T] (T original) [0x00039] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at MER.Features.Serializable.Schematics.SerializableSchematic.SpawnOrUpdateObject (LabApi.Features.Wrappers.Room room, UnityEngine.GameObject instance) [0x00000] in /_/MER/Features/Serializable/Schematics/SerializableSchematic.cs:19 
+  at MER.Features.ObjectSpawner.SpawnSchematic (MER.Features.Serializable.Schematics.SerializableSchematic serializableSchematic) [0x00000] in /_/MER/Features/ObjectSpawner.cs:19 
+  at MER.Features.ObjectSpawner.SpawnSchematic (System.String schematicName, UnityEngine.Vector3 position, UnityEngine.Quaternion rotation) [0x00000] in /_/MER/Features/ObjectSpawner.cs:30 
+  at BetaSpawnProbe.BetaSpawnProbePlugin+<Run>d__11.MoveNext () [0x000d5] in <34401d5af10b46059bbe56382cc4fec9>:0 
+The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+UPnP failed: Exception of type 'LiteNetLib4Mirror.Open.Nat.NatDeviceNotFoundException' was thrown.
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T9] UPnP failed: Exception of type 'LiteNetLib4Mirror.Open.Nat.NatDeviceNotFoundException' was thrown.
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+Internal: deleting an allocation that is older than its permitted lifetime of 4 frames (age = 5)
+[T4] Internal: deleting an allocation that is older than its permitted lifetime of 4 frames (age = 5)
+[37mLoading cmd bindings...
+The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+The referenced script on this Behaviour (Game Object '15') is missing!
+The referenced script on this Behaviour (Game Object 'BrightnessPostProcessVolume') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Dummies') is missing!
+The referenced script on this Behaviour (Game Object '525600') is missing!
+The referenced script on this Behaviour (Game Object '26280000') is missing!
+The referenced script on this Behaviour (Game Object '300') is missing!
+The referenced script on this Behaviour (Game Object '30') is missing!
+The referenced script on this Behaviour (Game Object 'Follow') is missing!
+The referenced script on this Behaviour (Game Object 'Broadcasting') is missing!
+The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object '120') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object 'Bypass - OFF') is missing!
+The referenced script on this Behaviour (Game Object 'Green Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object '4320') is missing!
+The referenced script on this Behaviour (Game Object 'Cyan') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Green') is missing!
+The referenced script on this Behaviour (Game Object 'Teleport Outside') is missing!
+The referenced script on this Behaviour (Game Object 'UNMUTE') is missing!
+The referenced script on this Behaviour (Game Object 'Request') is missing!
+The referenced script on this Behaviour (Game Object 'Magenta') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+[T4] The referenced script on this Behaviour (Game Object '15') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'BrightnessPostProcessVolume') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Dummies') is missing!
+[T4] The referenced script on this Behaviour (Game Object '525600') is missing!
+[T4] The referenced script on this Behaviour (Game Object '26280000') is missing!
+[T4] The referenced script on this Behaviour (Game Object '300') is missing!
+[T4] The referenced script on this Behaviour (Game Object '30') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Follow') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Broadcasting') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object '120') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Bypass - OFF') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Green Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object '4320') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Cyan') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Green') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Teleport Outside') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'UNMUTE') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Request') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Magenta') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Reset') is missing!
+The referenced script on this Behaviour (Game Object 'Blood Decals') is missing!
+The referenced script on this Behaviour (Game Object 'Yellow') is missing!
+The referenced script on this Behaviour (Game Object '30') is missing!
+The referenced script on this Behaviour (Game Object 'Close') is missing!
+The referenced script on this Behaviour (Game Object 'Teleport') is missing!
+The referenced script on this Behaviour (Game Object '20160') is missing!
+The referenced script on this Behaviour (Game Object 'Cassie') is missing!
+The referenced script on this Behaviour (Game Object '60') is missing!
+The referenced script on this Behaviour (Game Object 'ResetMax') is missing!
+The referenced script on this Behaviour (Game Object 'Bring') is missing!
+The referenced script on this Behaviour (Game Object 'Spawn') is missing!
+The referenced script on this Behaviour (Game Object '25') is missing!
+The referenced script on this Behaviour (Game Object 'Status effects') is missing!
+The referenced script on this Behaviour (Game Object 'Red') is missing!
+The referenced script on this Behaviour (Game Object 'Keycode Reader') is missing!
+The referenced script on this Behaviour (Game Object 'DestroyAll') is missing!
+The referenced script on this Behaviour (Game Object 'Lock') is missing!
+The referenced script on this Behaviour (Game Object 'Role Element') is missing!
+The referenced script on this Behaviour (Game Object 'Administration') is missing!
+The referenced script on this Behaviour (Game Object 'Round Manager') is missing!
+The referenced script on this Behaviour (Game Object 'Send To Player') is missing!
+The referenced script on this Behaviour (Game Object 'Release') is missing!
+The referenced script on this Behaviour (Game Object 'RichText Toggle') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Legacy Tooltip') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'BloodEffectsSystem') is missing!
+The referenced script on this Behaviour (Game Object 'Role Management') is missing!
+The referenced script on this Behaviour (Game Object 'Italic') is missing!
+The referenced script on this Behaviour (Game Object '180') is missing!
+The referenced script on this Behaviour (Game Object 'Unlock') is missing!
+The referenced script on this Behaviour (Game Object 'Delay Slider') is missing!
+The referenced script on this Behaviour (Game Object '5') is missing!
+The referenced script on this Behaviour (Game Object '1') is missing!
+The referenced script on this Behaviour (Game Object '240') is missing!
+The referenced script on this Behaviour (Game Object 'Map Control') is missing!
+The referenced script on this Behaviour (Game Object 'Corpses') is missing!
+The referenced script on this Behaviour (Game Object 'Remove') is missing!
+The referenced script on this Behaviour (Game Object 'Clear All Effects') is missing!
+The referenced script on this Behaviour (Game Object '15') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object 'RichText Toggle') is missing!
+The referenced script on this Behaviour (Game Object '43200') is missing!
+The referenced script on this Behaviour (Game Object '1440') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object '1') is missing!
+The referenced script on this Behaviour (Game Object 'Destroy') is missing!
+The referenced script on this Behaviour (Game Object 'Data Request') is missing!
+The referenced script on this Behaviour (Game Object 'Unlock') is missing!
+The referenced script on this Behaviour (Game Object 'Bold') is missing!
+The referenced script on this Behaviour (Game Object 'Send Monospaced') is missing!
+The referenced script on this Behaviour (Game Object 'All Not Listed') is missing!
+The referenced script on this Behaviour (Game Object 'Staff Chat Notification') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Item') is missing!
+The referenced script on this Behaviour (Game Object 'Send') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Send') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Grant Loadout') is missing!
+The referenced script on this Behaviour (Game Object 'Inventory Management') is missing!
+The referenced script on this Behaviour (Game Object 'EZ') is missing!
+The referenced script on this Behaviour (Game Object 'LCZ') is missing!
+The referenced script on this Behaviour (Game Object 'ICOM-UNMUTE') is missing!
+The referenced script on this Behaviour (Game Object 'Staff Chat') is missing!
+The referenced script on this Behaviour (Game Object 'Intercom Reset') is missing!
+The referenced script on this Behaviour (Game Object 'Blue') is missing!
+The referenced script on this Behaviour (Game Object '144000') is missing!
+The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Reset') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blood Decals') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Yellow') is missing!
+[T4] The referenced script on this Behaviour (Game Object '30') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Close') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Teleport') is missing!
+The referenced script on this Behaviour (Game Object 'Set HP') is missing!
+[T4] The referenced script on this Behaviour (Game Object '20160') is missing!
+The referenced script on this Behaviour (Game Object 'Lock') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Cassie') is missing!
+[T4] The referenced script on this Behaviour (Game Object '60') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'ResetMax') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Bring') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Spawn') is missing!
+[T4] The referenced script on this Behaviour (Game Object '25') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Status effects') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Red') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Keycode Reader') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'DestroyAll') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Lock') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Role Element') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Administration') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Round Manager') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send To Player') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Release') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'RichText Toggle') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Legacy Tooltip') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'BloodEffectsSystem') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Role Management') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Italic') is missing!
+[T4] The referenced script on this Behaviour (Game Object '180') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Unlock') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Delay Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object '5') is missing!
+[T4] The referenced script on this Behaviour (Game Object '1') is missing!
+[T4] The referenced script on this Behaviour (Game Object '240') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Map Control') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Corpses') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Remove') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Clear All Effects') is missing!
+[T4] The referenced script on this Behaviour (Game Object '15') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'RichText Toggle') is missing!
+[T4] The referenced script on this Behaviour (Game Object '43200') is missing!
+[T4] The referenced script on this Behaviour (Game Object '1440') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object '1') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Destroy') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Data Request') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Unlock') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Bold') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send Monospaced') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All Not Listed') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Staff Chat Notification') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Item') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Grant Loadout') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Inventory Management') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'EZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'LCZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'ICOM-UNMUTE') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Staff Chat') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Intercom Reset') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blue') is missing!
+[T4] The referenced script on this Behaviour (Game Object '144000') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Set HP') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Lock') is missing!
+The referenced script on this Behaviour (Game Object 'Orange') is missing!
+The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+The referenced script on this Behaviour (Game Object 'All Listed') is missing!
+The referenced script on this Behaviour (Game Object 'Moderation') is missing!
+The referenced script on this Behaviour (Game Object 'Selected Role') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Template') is missing!
+The referenced script on this Behaviour (Game Object 'Bypass - ON') is missing!
+The referenced script on this Behaviour (Game Object '0') is missing!
+The referenced script on this Behaviour (Game Object 'All') is missing!
+The referenced script on this Behaviour (Game Object 'God - ON') is missing!
+The referenced script on this Behaviour (Game Object 'Template') is missing!
+The referenced script on this Behaviour (Game Object 'Underline') is missing!
+The referenced script on this Behaviour (Game Object '10') is missing!
+The referenced script on this Behaviour (Game Object 'DefaultPostProcessVolume') is missing!
+The referenced script on this Behaviour (Game Object 'Send To All') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Force-equip') is missing!
+The referenced script on this Behaviour (Game Object 'Set Max') is missing!
+The referenced script on this Behaviour (Game Object 'EZ') is missing!
+The referenced script on this Behaviour (Game Object 'Give') is missing!
+The referenced script on this Behaviour (Game Object '20') is missing!
+The referenced script on this Behaviour (Game Object '5') is missing!
+The referenced script on this Behaviour (Game Object 'Global Intercom - ON') is missing!
+The referenced script on this Behaviour (Game Object 'Send Silently') is missing!
+The referenced script on this Behaviour (Game Object 'Teleport') is missing!
+The referenced script on this Behaviour (Game Object 'White') is missing!
+The referenced script on this Behaviour (Game Object 'Noclip - OFF') is missing!
+The referenced script on this Behaviour (Game Object '720') is missing!
+The referenced script on this Behaviour (Game Object 'All') is missing!
+The referenced script on this Behaviour (Game Object 'Shadows') is missing!
+The referenced script on this Behaviour (Game Object 'Open Wiki') is missing!
+The referenced script on this Behaviour (Game Object 'Items') is missing!
+The referenced script on this Behaviour (Game Object 'Repair') is missing!
+The referenced script on this Behaviour (Game Object 'Surface') is missing!
+The referenced script on this Behaviour (Game Object 'Go To') is missing!
+The referenced script on this Behaviour (Game Object '10080') is missing!
+The referenced script on this Behaviour (Game Object 'Clear') is missing!
+The referenced script on this Behaviour (Game Object 'Heal') is missing!
+The referenced script on this Behaviour (Game Object 'Disarm') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Clear') is missing!
+The referenced script on this Behaviour (Game Object 'Request') is missing!
+The referenced script on this Behaviour (Game Object 'God - OFF') is missing!
+The referenced script on this Behaviour (Game Object '45') is missing!
+The referenced script on this Behaviour (Game Object 'Template') is missing!
+The referenced script on this Behaviour (Game Object 'HCZ') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Red Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Give') is missing!
+The referenced script on this Behaviour (Game Object 'Remove') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object 'All') is missing!
+The referenced script on this Behaviour (Game Object 'Surface') is missing!
+The referenced script on this Behaviour (Game Object 'Reset Values') is missing!
+The referenced script on this Behaviour (Game Object 'Strikethrough') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Global Intercom - OFF') is missing!
+The referenced script on this Behaviour (Game Object 'Destroy') is missing!
+The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+The referenced script on this Behaviour (Game Object 'Noclip - ON') is missing!
+The referenced script on this Behaviour (Game Object 'Open') is missing!
+The referenced script on this Behaviour (Game Object 'Settings') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Orange') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All Listed') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Moderation') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Selected Role') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Template') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Bypass - ON') is missing!
+[T4] The referenced script on this Behaviour (Game Object '0') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'God - ON') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Template') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Underline') is missing!
+[T4] The referenced script on this Behaviour (Game Object '10') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'DefaultPostProcessVolume') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send To All') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Force-equip') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Set Max') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'EZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Give') is missing!
+[T4] The referenced script on this Behaviour (Game Object '20') is missing!
+[T4] The referenced script on this Behaviour (Game Object '5') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Global Intercom - ON') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Send Silently') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Teleport') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'White') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Noclip - OFF') is missing!
+[T4] The referenced script on this Behaviour (Game Object '720') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Shadows') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Open Wiki') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Items') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Repair') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Surface') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Go To') is missing!
+[T4] The referenced script on this Behaviour (Game Object '10080') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Clear') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Heal') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Disarm') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Clear') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Request') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'God - OFF') is missing!
+[T4] The referenced script on this Behaviour (Game Object '45') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Template') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'HCZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Red Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Give') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Remove') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Surface') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Reset Values') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Strikethrough') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Global Intercom - OFF') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Destroy') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'RemoteAdmin Canvas') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Noclip - ON') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Open') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Settings') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+The referenced script on this Behaviour (Game Object 'Confirm') is missing!
+The referenced script on this Behaviour (Game Object 'Blue Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Tooltip') is missing!
+The referenced script on this Behaviour (Game Object 'Clear Cassie') is missing!
+The referenced script on this Behaviour (Game Object 'HCZ') is missing!
+The referenced script on this Behaviour (Game Object 'Reset') is missing!
+The referenced script on this Behaviour (Game Object 'Intercom Timeout') is missing!
+The referenced script on this Behaviour (Game Object '480') is missing!
+The referenced script on this Behaviour (Game Object 'LCZ') is missing!
+The referenced script on this Behaviour (Game Object 'MUTE') is missing!
+The referenced script on this Behaviour (Game Object 'HCZVolume') is missing!
+The referenced script on this Behaviour (Game Object 'CharacterCamera') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object '300') is missing!
+The referenced script on this Behaviour (Game Object 'Guns') is missing!
+The referenced script on this Behaviour (Game Object '60') is missing!
+The referenced script on this Behaviour (Game Object 'ICOM-MUTE') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'All') is missing!
+The referenced script on this Behaviour (Game Object 'Staff Chat') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Button') is missing!
+The referenced script on this Behaviour (Game Object 'Stutter Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Status Effect Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Blue Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Tooltip') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Clear Cassie') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'HCZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Reset') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Intercom Timeout') is missing!
+[T4] The referenced script on this Behaviour (Game Object '480') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'LCZ') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'MUTE') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'HCZVolume') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'CharacterCamera') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object '300') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Guns') is missing!
+[T4] The referenced script on this Behaviour (Game Object '60') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'ICOM-MUTE') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'All') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Staff Chat') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Button') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Stutter Slider') is missing!
+[T4] The referenced script on this Behaviour (Game Object 'Status Effect Button') is missing!
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system Checkpoint Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Checkpoint Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Checkpoint Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Checkpoint Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system HCZ Clean Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system HCZ Clean Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system HCZ Clean Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system HCZ Clean Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system LCZ Large Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system LCZ Large Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system LCZ Large Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system LCZ Large Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system HCZ 127 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system HCZ 127 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system HCZ 127 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system HCZ 127 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system HCZ 049 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system HCZ 049 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system HCZ 049 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system HCZ 049 Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system LCZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system LCZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system LCZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system LCZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system HCZ Armored Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system HCZ Armored Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system HCZ Armored Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system HCZ Armored Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+No mesh data available for mesh Cube_cell.001 on particle system EZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system EZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system EZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system EZ Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system Larger Sub-particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.001 on particle system HCZ Recontainment Button Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.002 on particle system HCZ Recontainment Button Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.003 on particle system HCZ Recontainment Button Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+No mesh data available for mesh Cube_cell.004 on particle system HCZ Recontainment Button Glass Particles. Make sure Read/Write Enabled is set in the importer to work on the particle system renderer
+UnloadTime: 18.820184 ms
+Noise reducer enabled
+[37m[DEBUG_MAPGEN] Server has successfully generated a random seed: 1983579928
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+The referenced script on this Behaviour (Game Object 'MicroHIDpedestal') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+The referenced script on this Behaviour (Game Object 'Blatant Asset Reuse (1)') is missing!
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+[33m[LabAPI INTERNAL WARN] Missing DoorName enum value for door name tag EZ_GATE_B_CHECKPOINT
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
+Trying to access a shader but no shaders were included in the build because Dedicated Server Optimizations is enabled.
+ArgumentNullException: Value cannot be null.
+Parameter name: shader
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00011] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material.CreateWithShader (UnityEngine.Material self, UnityEngine.Shader shader) [0x00003] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Material..ctor (UnityEngine.Shader shader) [0x00006] in <c36a078fa9b24ccd9718f114e40a6604>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.UpdateAreaLightEmissiveMesh (System.Boolean fromTimeLine) [0x001c3] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+  at UnityEngine.Rendering.HighDefinition.HDAdditionalLightData.Awake () [0x00006] in <235eb19d7be6416d86c8397ad6b4a6d7>:0 
+UnityEngine.Object:Internal_InstantiateSingleWithParent_Injected(IntPtr, IntPtr, Vector3&, Quaternion&)
+UnityEngine.Object:Internal_InstantiateSingleWithParent(Object, Transform, Vector3, Quaternion)
+UnityEngine.Object:Instantiate(Object, Vector3, Quaternion, Transform)
+UnityEngine.Object:Instantiate(SpawnableRoom, Vector3, Quaternion, Transform)
+MapGeneration.AtlasZoneGenerator:SpawnRoom(AtlasInterpretation, SpawnableRoom)
+MapGeneration.AtlasZoneGenerator:ProcessInterpreted(AtlasInterpretation, Random)
+MapGeneration.AtlasZoneGenerator:Generate(Random)
+MapGeneration.EntranceZoneGenerator:Generate(Random)
+MapGeneration.SeedSynchronizer:GenerateFacility()
+MapGeneration.SeedSynchronizer:GenerateLevel(Boolean)
+MapGeneration.SeedSynchronizer:Awake()
+
